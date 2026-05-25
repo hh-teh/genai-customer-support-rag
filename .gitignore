@@ -1,0 +1,10 @@
+venv/
+.venv/
+.env
+__pycache__/
+*.pyc
+data/customer_support.csv
+vector_store/
+.pytest_cache/
+.streamlit/
+.git/
